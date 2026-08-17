@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=0.8, maximum-scale=1.0, user-scalable=no">
-    <title>💖 Khushi Said Yes! 💖</title>
+    <title>💖 Sweta Said Yes! 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         * {
             margin: 0;
@@ -18,7 +21,7 @@
 
         body {
             background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
-            font-family: 'Georgia', serif;
+            font-family: 'Poppins', 'Georgia', serif;
             overflow-x: hidden;
             position: relative;
         }
@@ -130,6 +133,8 @@
         }
 
         .yay-text {
+            font-family: 'Playfair Display', 'Georgia', serif;
+            font-weight: 600;
             font-size: 3rem;
             color: #ffffff;
             text-shadow: 
@@ -141,6 +146,8 @@
         .yay-text .name-celebrate {
             display: block;
             font-size: 3.5rem;
+            font-weight: 700;
+            font-style: italic;
             background: linear-gradient(135deg, #ffd700, #ffaa00, #fff176);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -149,6 +156,8 @@
         }
 
         .sub-message {
+            font-family: 'Poppins', 'Georgia', serif;
+            font-weight: 300;
             font-size: 1.5rem;
             color: #c8c8e0;
             margin-bottom: 30px;
@@ -193,6 +202,8 @@
         }
 
         .love-title {
+            font-family: 'Playfair Display', 'Georgia', serif;
+            font-weight: 600;
             font-size: 1.7rem;
             color: #ff69b4;
             margin-bottom: 25px;
@@ -327,7 +338,7 @@
             font-size: 1rem;
             cursor: pointer;
             transition: transform 0.3s ease, box-shadow 0.3s ease;
-            font-family: 'Georgia', serif;
+            font-family: 'Poppins', 'Georgia', serif;
         }
 
         .close-note-btn:hover {
@@ -367,7 +378,7 @@
         .action-btn {
             padding: 15px 35px;
             font-size: 1rem;
-            font-family: 'Georgia', serif;
+            font-family: 'Poppins', 'Georgia', serif;
             background: linear-gradient(135deg, #ff6b6b 0%, #ff1493 50%, #a855f7 100%);
             color: white;
             border: none;
@@ -999,7 +1010,7 @@
         <div class="main-message">
             <h1 class="yay-text">
                 YAY! 🎉
-                <span class="name-celebrate">Khushi Said Yes!</span>
+                <span class="name-celebrate">Sweta Said Yes!</span>
             </h1>
             <p class="sub-message">You just made me the happiest person ever! 💕</p>
         </div>
@@ -1010,7 +1021,7 @@
             <span class="corner-deco corner-bl">✨</span>
             <span class="corner-deco corner-br">✨</span>
             
-            <h2 class="love-title">💌 My Dearest Khushi 💌</h2>
+            <h2 class="love-title">💌 My Dearest Sweta 💌</h2>
             
             <div class="love-text">
                 <p>From the moment I met you, I knew you were special. Every day with you feels like a beautiful adventure, and I can't imagine my life without your smile, your laugh, and your love.</p>
@@ -1152,7 +1163,7 @@
         <!-- Replace 'hug.gif' with your actual GIF filename -->
         <img src="bear-hug2.webp" alt="Virtual Hug" class="hug-gif">
     </div>
-    <div class="hug-message" id="hugMessage">Sending you the biggest virtual hug, Khushi! 🤗💖</div>
+    <div class="hug-message" id="hugMessage">Sending you the biggest virtual hug, Sweta! 🤗💖</div>
 
     <!-- Background Music -->
     <audio id="bgMusic" loop preload="metadata" crossorigin="anonymous">
@@ -1350,7 +1361,7 @@
             { emoji: "🥰", text: "I love the way you look at me - like I'm your whole world." },
             { emoji: "💕", text: "I love that you chose me, and I'd choose you in every lifetime." },
             { emoji: "🌈", text: "I love how you bring color and joy into my life." },
-            { emoji: "💖", text: "I love you simply because you're YOU, Khushi." },
+            { emoji: "💖", text: "I love you simply because you're YOU, Sweta." },
             { emoji: "🏠", text: "I love how anywhere feels like home when I'm with you." },
             { emoji: "🤝", text: "I love that you're my best friend and my soulmate." },
             { emoji: "💫", text: "I love every little thing about you - the list is endless!" }
@@ -1482,7 +1493,7 @@
             
             setTimeout(() => {
                 infinityContainer.classList.add('show');
-                text.textContent = '∞ Infinite Love for Khushi ∞';
+                text.textContent = '∞ Infinite Love for Sweta ∞';
                 text.classList.add('infinity-text');
             }, 300);
             
@@ -1628,7 +1639,7 @@
 
             if (distance < 0) {
                 document.getElementById('countdownSection').innerHTML = `
-                    <p class="countdown-title" style="color: #ff69b4; font-size: 1.5rem;">🎉 Happy Valentine's Day, Khushi! 🎉</p>
+                    <p class="countdown-title" style="color: #ff69b4; font-size: 1.5rem;">🎉 Happy Valentine's Day, Sweta! 🎉</p>
                     <p style="color: #e0e0e0; font-size: 1.2rem; margin-top: 10px;">Today is OUR special day! 💕</p>
                 `;
                 return;
@@ -1682,7 +1693,7 @@
                 fillLoveMeter(15);
             }
             
-            // Press 'K' for Khushi special
+            // Press 'K' for Sweta special
             if (e.key.toLowerCase() === 'k') {
                 for (let i = 0; i < 50; i++) {
                     setTimeout(() => {
@@ -1785,7 +1796,7 @@
         init();
 
         // ========== CONSOLE EASTER EGGS ==========
-        console.log('%c💕 Made with infinite love for Khushi! 💕', 
+        console.log('%c💕 Made with infinite love for Sweta! 💕', 
             'font-size: 24px; color: #ff69b4; font-weight: bold; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);');
         console.log('%c━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━', 
             'color: #a855f7;');
@@ -1795,7 +1806,7 @@
             'font-size: 12px; color: #ff69b4;');
         console.log('%c   H = Send virtual hug (GIF)', 
             'font-size: 12px; color: #ff69b4;');
-        console.log('%c   K = Khushi special! 💖', 
+        console.log('%c   K = Sweta special! 💖', 
             'font-size: 12px; color: #ff69b4;');
         console.log('%c   I = Instant infinity mode', 
             'font-size: 12px; color: #ff69b4;');
